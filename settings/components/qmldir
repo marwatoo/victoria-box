@@ -1,0 +1,17 @@
+MwBlock MwBlock.qml
+MwButton MwButton.qml
+MwChoiceRow MwChoiceRow.qml
+MwColorRow MwColorRow.qml
+MwEntryRow MwEntryRow.qml
+MwFlick MwFlick.qml
+MwGroup MwGroup.qml
+MwInfoRow MwInfoRow.qml
+MwPage MwPage.qml
+MwRow MwRow.qml
+MwSegRow MwSegRow.qml
+MwSlider MwSlider.qml
+MwSliderRow MwSliderRow.qml
+MwSpinRow MwSpinRow.qml
+MwSwitch MwSwitch.qml
+MwSwitchRow MwSwitchRow.qml
+MwTagRow MwTagRow.qml
