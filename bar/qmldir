@@ -1,0 +1,6 @@
+Bar Bar.qml
+BarItem BarItem.qml
+Equalizer Equalizer.qml
+Spark Spark.qml
+TagStrip TagStrip.qml
+TaskList TaskList.qml
