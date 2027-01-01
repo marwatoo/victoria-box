@@ -1,0 +1,25 @@
+# ~/.config/openbox/autostart  -  what Openbox starts with the session (a shell script, lines run in order).
+# Settings > Openbox > Startup lists these lines and can switch the ones Victoria-Box replaces off (it comments them out).
+
+# --- Victoria-Box: the panel, popups, notifications, lock screen ... (copy this folder to ~/.config/quickshell/victoria-box)
+qs -c victoria-box &
+
+# --- compositor (shadows, blur, rounded corners, fading): Settings > Compositor
+picom --config ~/.config/picom/picom.conf &
+
+# --- keyboard layouts (the panel shows the active one). Example: French + Arabic, switch with Alt+Shift
+# setxkbmap -layout fr,ma -option grp:alt_shift_toggle
+
+# --- wallpaper (Victoria-Box restores the one chosen in its wallpaper picker; this is only needed for a first login)
+# nitrogen --restore &
+
+# --- screen layout (Settings > Display describes it; set it with xrandr or autorandr)
+# xrandr --output eDP-1 --auto
+
+# --- polkit agent (asks for your password when a program needs it)
+# /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1 &
+
+# --- the lock screen needs a locker as a fallback, in case the panel ever dies while the screen is locked
+# xfce4-screensaver &        # or install i3lock / slock
+
+# Do NOT start a second panel (tint2, polybar ...) or a second notification daemon (dunst ...): Victoria-Box replaces them.

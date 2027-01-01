@@ -1,0 +1,452 @@
+[
+ {
+  "key": "W-q",
+  "label": "App launcher",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call launcher toggle"
+   }
+  ]
+ },
+ {
+  "key": "W-i",
+  "label": "Settings",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call settings toggle"
+   }
+  ]
+ },
+ {
+  "key": "W-l",
+  "label": "Lock the screen",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call lock lock"
+   }
+  ]
+ },
+ {
+  "key": "W-S-e",
+  "label": "Power menu",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call power toggle"
+   }
+  ]
+ },
+ {
+  "key": "W-v",
+  "label": "Clipboard history",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call panel toggle clip"
+   }
+  ]
+ },
+ {
+  "key": "W-period",
+  "label": "Emoji picker",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call panel toggle emoji"
+   }
+  ]
+ },
+ {
+  "key": "W-n",
+  "label": "Notifications",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call panel toggle notifs"
+   }
+  ]
+ },
+ {
+  "key": "W-k",
+  "label": "Shortcut cheat sheet",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call panel toggle hotkeys"
+   }
+  ]
+ },
+ {
+  "key": "W-f",
+  "label": "File manager",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call panel toggle files"
+   }
+  ]
+ },
+ {
+  "key": "W-w",
+  "label": "Wallpaper picker",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call panel toggle wallpaper"
+   }
+  ]
+ },
+ {
+  "key": "Print",
+  "label": "Screenshot (region)",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call screenshot region"
+   }
+  ]
+ },
+ {
+  "key": "S-Print",
+  "label": "Screenshot (screen)",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call screenshot full"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioRaiseVolume",
+  "label": "Volume up",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call audio up"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioLowerVolume",
+  "label": "Volume down",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call audio down"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioMute",
+  "label": "Mute",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call audio mute"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioMicMute",
+  "label": "Mic mute",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call audio micmute"
+   }
+  ]
+ },
+ {
+  "key": "XF86MonBrightnessUp",
+  "label": "Brightness up",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call brightness up"
+   }
+  ]
+ },
+ {
+  "key": "XF86MonBrightnessDown",
+  "label": "Brightness down",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "qs -c victoria-box ipc call brightness down"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioPlay",
+  "label": "Play / pause",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "playerctl play-pause"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioNext",
+  "label": "Next track",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "playerctl next"
+   }
+  ]
+ },
+ {
+  "key": "XF86AudioPrev",
+  "label": "Previous track",
+  "actions": [
+   {
+    "name": "Execute",
+    "command": "playerctl previous"
+   }
+  ]
+ },
+ {
+  "key": "W-Right",
+  "label": "Desktop right",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "right"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-Left",
+  "label": "Desktop left",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "left"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-1",
+  "label": "Go to desktop 1",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "1"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-1",
+  "label": "Send window to desktop 1",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "1"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-2",
+  "label": "Go to desktop 2",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "2"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-2",
+  "label": "Send window to desktop 2",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "2"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-3",
+  "label": "Go to desktop 3",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "3"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-3",
+  "label": "Send window to desktop 3",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "3"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-4",
+  "label": "Go to desktop 4",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "4"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-4",
+  "label": "Send window to desktop 4",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "4"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-5",
+  "label": "Go to desktop 5",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "5"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-5",
+  "label": "Send window to desktop 5",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "5"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-6",
+  "label": "Go to desktop 6",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "6"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-6",
+  "label": "Send window to desktop 6",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "6"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-7",
+  "label": "Go to desktop 7",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "7"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-7",
+  "label": "Send window to desktop 7",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "7"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-8",
+  "label": "Go to desktop 8",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "8"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-8",
+  "label": "Send window to desktop 8",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "8"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-9",
+  "label": "Go to desktop 9",
+  "actions": [
+   {
+    "name": "GoToDesktop",
+    "args": {
+     "to": "9"
+    }
+   }
+  ]
+ },
+ {
+  "key": "W-S-9",
+  "label": "Send window to desktop 9",
+  "actions": [
+   {
+    "name": "SendToDesktop",
+    "args": {
+     "to": "9"
+    }
+   }
+  ]
+ }
+]

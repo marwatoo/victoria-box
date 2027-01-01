@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ~/.config/openbox/menu.xml - the menu a right click on the desktop opens. Edit it in Settings > Openbox > Menu,
+     or by hand. Openbox reads it again after: openbox reconfigure (Settings > Openbox > Menu does that for you) -->
+<openbox_menu xmlns="http://openbox.org/"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://openbox.org/ file:///usr/share/openbox/menu.xsd">
+
+<menu id="root-menu" label="Openbox 3">
+  <item label="Applications">
+    <action name="Execute"><command>qs -c victoria-box ipc call launcher toggle</command></action>
+  </item>
+  <item label="Terminal">
+    <action name="Execute"><command>st</command></action>
+  </item>
+  <item label="Web browser">
+    <action name="Execute"><command>xdg-open https://</command></action>
+  </item>
+  <item label="Files">
+    <action name="Execute"><command>qs -c victoria-box ipc call panel toggle files</command></action>
+  </item>
+  <separator />
+  <menu id="client-list-combined-menu"/>
+  <separator />
+  <item label="Wallpaper">
+    <action name="Execute"><command>qs -c victoria-box ipc call wallpaper toggle</command></action>
+  </item>
+  <item label="Settings">
+    <action name="Execute"><command>qs -c victoria-box ipc call settings open</command></action>
+  </item>
+  <item label="Reload Openbox">
+    <action name="Reconfigure" />
+  </item>
+  <separator />
+  <item label="Lock">
+    <action name="Execute"><command>qs -c victoria-box ipc call lock lock</command></action>
+  </item>
+  <item label="Power">
+    <action name="Execute"><command>qs -c victoria-box ipc call power toggle</command></action>
+  </item>
+  <item label="Log out">
+    <action name="Exit"><prompt>yes</prompt></action>
+  </item>
+</menu>
+
+</openbox_menu>
